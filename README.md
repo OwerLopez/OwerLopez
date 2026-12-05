@@ -11,6 +11,7 @@
         🚀 Systems Engineering student at <b>UNSA</b> (Arequipa, Peru) building <b>data systems on official open data</b> — early-warning models for public works, auditable Earth-observation analytics — and <b>production-grade backends</b>. I ship REST APIs with <b>Java 17 / Spring Boot</b> and <b>NestJS</b>, engineer data with <b>advanced SQL and Python (pandas)</b>, and embed <b>machine learning where the data lives</b> — like cutting inference latency <b>from 2000ms to 20ms (−99%)</b> with ONNX Runtime inside the JVM at <b>96% recall</b>.
       </p>
       <p>
+        📄 Co-author · <b>WAIMLAp 2026 (Springer)</b> — <i>Hybrid Corrective RAG for Grounded Generation on Peruvian Medicinal Plants</i><br/>
         🛰️ Hackathons 2026: <b>NASA Space Apps</b> (Arequipa) · <b>Global Quipu Hackathon</b> (Cusco) · <b>FLIT AI</b> (Arequipa)<br/>
         🏆 2× first place (NEXIA "Build with AI" 2026 · UNSA Project Fair 2024) · 📜 <b><a href="https://www.credly.com/users/ower-frank-lopez-arela">51 certifications</a></b> (Oracle, AWS, Google Cloud, Alura — verified on Credly) · 🎓 Top 20% of my cohort.
       </p>
@@ -98,19 +99,45 @@
 ---
 
 <!-- Proyectos Destacados -->
-<h2 align="center">🚀 Fᴇᴀᴛᴜʀᴇᴅ Pʀᴏᴊᴇᴄᴛs</h2>
+<h2 align="center">🏆 Tᴏᴘ 3 Pʀᴏᴊᴇᴄᴛs</h2>
 
-<p align="center"><i>Real-world systems built on official open data, with reproducible pipelines, honest metrics and live demos.</i></p>
+<p align="center"><i>Systems built on real data, with reproducible pipelines, honest metrics and published results.</i></p>
 
 <table align="center">
   <tr>
+    <td width="50%" align="center"><b>🥇 #1 · TerraVerdict</b></td>
+    <td width="50%" align="center"><b>🥈 #2 · SIRCA-RAG</b></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://github.com/OwerLopez/terraverdict"><img src="./assets/cards/terraverdict.svg" alt="TerraVerdict" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/OwerLopez/sato_peru_2026"><img src="./assets/cards/sato.svg" alt="SATO" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/OwerLopez/sirca-rag-medicinal-plants"><img src="./assets/cards/sirca-rag.svg" alt="SIRCA-RAG" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://terraverdict.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/OwerLopez/terraverdict"><b>Code</b></a></td>
-    <td align="center"><a href="https://github.com/OwerLopez/sato_peru_2026"><b>Code & thesis</b></a></td>
+    <td align="center"><a href="https://github.com/OwerLopez/sirca-rag-medicinal-plants"><b>Code</b></a> · <a href="https://github.com/OwerLopez/sirca-rag-medicinal-plants/releases/tag/v1.0-index"><b>Index release</b></a> · <a href="https://github.com/OwerLopez/sirca-rag-medicinal-plants#how-to-cite"><b>Paper</b></a></td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><b>🥉 #3 · SATO</b></td>
+    <td width="50%" align="center"><b>📄 Published research</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/OwerLopez/sato_peru_2026"><img src="./assets/cards/sato.svg" alt="SATO" width="100%"></a></td>
+    <td width="50%" valign="top">
+      <p><b>Hybrid Corrective RAG for Grounded Generation on Peruvian Medicinal Plants</b></p>
+      <p>Marron Carcausto, D., <b>Lopez Arela, O.</b>, Arroyo Paz, A.<br/>
+      <i>WAIMLAp 2026 · Lima, Peru · Springer ACSAR series</i></p>
+      <p>Corrective RAG with per-document absolute routing, evaluated on a 50-query bilingual benchmark, 27 OOD probes and a 5-way ablation.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/OwerLopez/sato_peru_2026"><b>Code & thesis</b></a></td>
+    <td align="center"><a href="https://github.com/OwerLopez/sirca-rag-medicinal-plants#how-to-cite"><b>How to cite</b></a></td>
+  </tr>
+</table>
+
+<h3 align="center">✨ Mᴏʀᴇ Hɪɢʜʟɪɢʜᴛs</h3>
+
+<table align="center">
   <tr>
     <td width="50%"><a href="https://github.com/OwerLopez/KnotZero"><img src="./assets/cards/knotzero.svg" alt="KnotZero" width="100%"></a></td>
     <td width="50%"><a href="https://github.com/OwerLopez/caja-negra-obras"><img src="./assets/cards/caja-negra.svg" alt="Caja Negra de Obra" width="100%"></a></td>
@@ -131,6 +158,16 @@
 
 ---
 
+<!-- Publicaciones -->
+<h2 align="center">📄 Publications</h2>
+
+| Year | Publication | Venue | Code |
+|---|---|---|---|
+| 2026 | *Hybrid Corrective RAG for Grounded Generation on Peruvian Medicinal Plants* · Marron Carcausto, D., **Lopez Arela, O.**, Arroyo Paz, A. | WAIMLAp 2026 · Springer ACSAR | [sirca-rag-medicinal-plants](https://github.com/OwerLopez/sirca-rag-medicinal-plants) |
+
+---
+
+
 <!-- Indice de proyectos -->
 <h2 align="center">🗂️ Pʀᴏᴊᴇᴄᴛ Iɴᴅᴇx</h2>
 
@@ -141,6 +178,7 @@
 |---|---|---|
 | [TerraVerdict](https://github.com/OwerLopez/terraverdict) | Auditable Earth-system trend verdicts for Arequipa · NASA Space Apps 2026 | Python · TypeScript · FastAPI · NASA GIBS |
 | [SATO](https://github.com/OwerLopez/sato_peru_2026) | Early warning of delays in Peru's public works from official open data · thesis | LightGBM · SHAP · PostgreSQL · React |
+| [SIRCA-RAG](https://github.com/OwerLopez/sirca-rag-medicinal-plants) | Hybrid corrective RAG with cited answers on Peruvian medicinal plants · WAIMLAp 2026 (Springer) | LangGraph · FAISS · BM25 · FastAPI |
 | [KnotZero](https://github.com/OwerLopez/KnotZero) | Statistical structure search in Inca khipus · Quipu Hackathon 2026 | Python · DuckDB · PyTorch · Three.js |
 | [Caja Negra de Obra](https://github.com/OwerLopez/caja-negra-obras) | Virtual inspector of the digital site logbook: stalled queries and 60-day risk | Sentence-BERT · LightGBM · TreeSHAP |
 | [VisionTransit AI](https://github.com/OwerLopez/VisionTransit_AI) | Occupancy and risk monitoring in informal public transport, single camera | YOLO11 · FastAPI · React |
