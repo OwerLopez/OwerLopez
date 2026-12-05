@@ -6,11 +6,12 @@
   <tr>
     <td width="65%" valign="top">
       <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> I'M OWER FRANK!</h1>
-      <p><b>Junior Data Engineer & Backend Developer | SQL · Python · Java · Spring Boot</b></p>
+      <p><b>Data &amp; ML Engineer · Backend Developer | Python · SQL · Java · Spring Boot · TypeScript</b></p>
       <p>
-        🚀 Systems Engineering student (9th semester, <b>UNSA</b>) building <b>production-grade backends and data solutions</b>. I ship REST APIs with <b>Java 17 / Spring Boot</b> and <b>NestJS</b>, engineer data with <b>advanced SQL and Python (pandas)</b>, and embed <b>machine learning where the data lives</b> — like cutting inference latency <b>from 2000ms to 20ms (−99%)</b> with ONNX Runtime inside the JVM at <b>96% recall</b>.
+        🚀 Systems Engineering student at <b>UNSA</b> (Arequipa, Peru) building <b>data systems on official open data</b> — early-warning models for public works, auditable Earth-observation analytics — and <b>production-grade backends</b>. I ship REST APIs with <b>Java 17 / Spring Boot</b> and <b>NestJS</b>, engineer data with <b>advanced SQL and Python (pandas)</b>, and embed <b>machine learning where the data lives</b> — like cutting inference latency <b>from 2000ms to 20ms (−99%)</b> with ONNX Runtime inside the JVM at <b>96% recall</b>.
       </p>
       <p>
+        🛰️ Hackathons 2026: <b>NASA Space Apps</b> (Arequipa) · <b>Global Quipu Hackathon</b> (Cusco) · <b>FLIT AI</b> (Arequipa)<br/>
         🏆 2× first place (NEXIA "Build with AI" 2026 · UNSA Project Fair 2024) · 📜 <b><a href="https://www.credly.com/users/ower-frank-lopez-arela">51 certifications</a></b> (Oracle, AWS, Google Cloud, Alura — verified on Credly) · 🎓 Top 20% of my cohort.
       </p>
       <div>
@@ -19,9 +20,6 @@
         <img src="https://komarev.com/ghpvc/?username=OwerLopez&label=PROFILE%20VIEWS&color=00d4ff&style=for-the-badge" />
       </div>
       <br/>
-      <p>
-        🌐 <b><a href="https://owerlopez.dev">owerlopez.dev</a></b> — interactive portfolio: live GitHub feed, SQL console & real-time metrics. <i>Try the terminal and type <code>sudo hire-me</code></i> 😉
-      </p>
     </td>
     <td width="35%" valign="middle" align="right">
       <img src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png" width="100%">
@@ -102,50 +100,134 @@
 <!-- Proyectos Destacados -->
 <h2 align="center">🚀 Fᴇᴀᴛᴜʀᴇᴅ Pʀᴏᴊᴇᴄᴛs</h2>
 
+<p align="center"><i>Real-world systems built on official open data, with reproducible pipelines, honest metrics and live demos.</i></p>
+
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧠 ChurnInsight Backend</h3>
-      <p>Enterprise churn-prediction platform: <b>Spring Boot 3.4 + embedded ONNX inference</b>. Latency <b>2000ms → 20ms (−99%)</b>, <b>96% recall</b>, JWT-secured.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/ChurnInsight-Backend"><b>Explore Repo →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📉 Telecom Churn ML Pipeline</h3>
-      <p>End-to-end <b>ML pipeline</b>: feature engineering, class balancing, model comparison & evaluation with <b>scikit-learn</b>.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/telecom-churn-ml-pipeline"><b>Explore Repo →</b></a></p>
-    </td>
+    <td width="50%"><a href="https://github.com/OwerLopez/terraverdict"><img src="./assets/cards/terraverdict.svg" alt="TerraVerdict" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/OwerLopez/sato_peru_2026"><img src="./assets/cards/sato.svg" alt="SATO" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔎 Telecom Churn EDA</h3>
-      <p>Exploratory data analysis of customer churn: cleaning, EDA and <b>business insights</b> with Python & pandas.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/telecom-churn-eda"><b>Explore Repo →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚡ WeWinTI Full-Stack</h3>
-      <p>Full-stack platform: <b>React 19 + Tailwind v4</b> frontend with auth & protected routes, powered by a <b>NestJS</b> API.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/wewinti-fullstack-app"><b>Explore Repo →</b></a></p>
-    </td>
+    <td align="center"><a href="https://terraverdict.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/OwerLopez/terraverdict"><b>Code</b></a></td>
+    <td align="center"><a href="https://github.com/OwerLopez/sato_peru_2026"><b>Code & thesis</b></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧪 NovaChef Restaurant Platform</h3>
-      <p>Full-stack delivery platform with an <b>extensive automated test suite</b> — unit, integration, security, BVA/EP.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/novachef-restaurant-platform"><b>Explore Repo →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📱 Elderly Care App</h3>
-      <p><b>Flutter</b> medication-adherence app: hybrid <b>SQLite/Firebase</b> architecture, accessible UX, Android 14+ notifications.</p>
-      <p align="center"><a href="https://github.com/OwerLopez/elderly-care-app-flutter"><b>Explore Repo →</b></a></p>
-    </td>
+    <td width="50%"><a href="https://github.com/OwerLopez/KnotZero"><img src="./assets/cards/knotzero.svg" alt="KnotZero" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/OwerLopez/caja-negra-obras"><img src="./assets/cards/caja-negra.svg" alt="Caja Negra de Obra" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://knotzero-quipu.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/OwerLopez/KnotZero"><b>Code</b></a></td>
+    <td align="center"><a href="https://owerlopez.github.io/caja-negra-obras/"><b>Live demo</b></a> · <a href="https://github.com/OwerLopez/caja-negra-obras"><b>Code</b></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/OwerLopez/ChurnInsight-Backend"><img src="./assets/cards/churninsight.svg" alt="ChurnInsight" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/OwerLopez/RepairAI"><img src="./assets/cards/repairai.svg" alt="ReparaAI" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://owerlopez.github.io/ChurnInsight-Frontend/"><b>Dashboard</b></a> · <a href="https://github.com/OwerLopez/ChurnInsight-Backend"><b>Backend</b></a> · <a href="https://github.com/OwerLopez/ChurnInsight-Frontend"><b>Frontend</b></a></td>
+    <td align="center"><a href="https://owerlopez.github.io/RepairAI/"><b>Live demo</b></a> · <a href="https://github.com/OwerLopez/RepairAI"><b>Code</b></a></td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://owerlopez.dev">
-    <img src="https://img.shields.io/badge/🌐%20See%20them%20live%20at-owerlopez.dev-2b5cff?style=for-the-badge" />
-  </a>
-</p>
+---
+
+<!-- Indice de proyectos -->
+<h2 align="center">🗂️ Pʀᴏᴊᴇᴄᴛ Iɴᴅᴇx</h2>
+
+<details open>
+<summary><b>🌍 Applied Data Science & Machine Learning</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [TerraVerdict](https://github.com/OwerLopez/terraverdict) | Auditable Earth-system trend verdicts for Arequipa · NASA Space Apps 2026 | Python · TypeScript · FastAPI · NASA GIBS |
+| [SATO](https://github.com/OwerLopez/sato_peru_2026) | Early warning of delays in Peru's public works from official open data · thesis | LightGBM · SHAP · PostgreSQL · React |
+| [KnotZero](https://github.com/OwerLopez/KnotZero) | Statistical structure search in Inca khipus · Quipu Hackathon 2026 | Python · DuckDB · PyTorch · Three.js |
+| [Caja Negra de Obra](https://github.com/OwerLopez/caja-negra-obras) | Virtual inspector of the digital site logbook: stalled queries and 60-day risk | Sentence-BERT · LightGBM · TreeSHAP |
+| [VisionTransit AI](https://github.com/OwerLopez/VisionTransit_AI) | Occupancy and risk monitoring in informal public transport, single camera | YOLO11 · FastAPI · React |
+| [Aura-Slurry](https://github.com/OwerLopez/slurry) | Acoustic predictive maintenance for mining slurry pumps · FLIT Hackathon 2026 | librosa · Random Forest · WebSockets |
+| [Telecom Churn ML Pipeline](https://github.com/OwerLopez/telecom-churn-ml-pipeline) | End-to-end churn model: feature engineering, balancing, model comparison | scikit-learn · pandas |
+| [Telecom Churn EDA](https://github.com/OwerLopez/telecom-churn-eda) | Data cleaning, EDA and business insights on telecom churn | pandas · Jupyter |
+| [Python Data Analysis](https://github.com/OwerLopez/python-data-analysis-challenges) | pandas, NumPy and statistics challenges | pandas · NumPy |
+
+</details>
+
+<details>
+<summary><b>⚙️ Backend & Full-Stack</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [ChurnInsight Backend](https://github.com/OwerLopez/ChurnInsight-Backend) | Churn API with ONNX inference inside the JVM (2 s → 20 ms) | Spring Boot 3.4 · ONNX · MySQL · JWT |
+| [ChurnInsight Frontend](https://github.com/OwerLopez/ChurnInsight-Frontend) | Analytics dashboard over the churn API | JavaScript · Chart.js |
+| [NovaChef](https://github.com/OwerLopez/novachef-restaurant-platform) | Restaurant delivery platform with unit, integration and security tests | Python · REST |
+| [WeWinTI](https://github.com/OwerLopez/wewinti-fullstack-app) | Full-stack app with auth and protected routes | React 19 · NestJS · Tailwind v4 |
+| [AI Workflow Recorder](https://github.com/OwerLopez/ai-workflow-recorder) | Browser telemetry and deterministic workflow automation | Python · Docker · Extension |
+| [Qt Water Resources](https://github.com/OwerLopez/qt-water-resources-system) | Desktop information system for basins, dams and canals | C++ · Qt |
+
+</details>
+
+<details>
+<summary><b>📱 Mobile</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [ReparaAI](https://github.com/OwerLopez/RepairAI) | Garment damage analysis and offline repair guide, with research paper | Flutter · Dart |
+| [AI Life OS](https://github.com/OwerLopez/AI_Life_OS_mobile) | Notes and tasks with Gemini summarisation, offline-first sync | Kotlin · Compose · Room · Firestore |
+| [GestorTareasPro](https://github.com/OwerLopez/GestorTareasPro) | Task and habit manager with streaks, Clean Architecture | Kotlin · Compose |
+| [Elderly Care](https://github.com/OwerLopez/elderly-care-app-flutter) | Medication adherence for older adults, Android 14+ alerts | Flutter · SQLite · Firebase |
+| [Virtual Museum](https://github.com/OwerLopez/Virtual_Museum_App) | Immersive exhibit browsing | Kotlin · Android |
+| [JetpackStore](https://github.com/OwerLopez/JetpackStore-ModularUI) | Modular e-commerce UI | Kotlin · Compose |
+| [MatriLab](https://github.com/OwerLopez/matrilab-epis-react-native) | Cross-platform academic app | React Native · Expo |
+
+</details>
+
+<details>
+<summary><b>✅ Software Quality & Testing</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [VigiSalud Malaria](https://github.com/OwerLopez/vigisalud-malaria-iso25010) | Malaria surveillance dashboard + ISO/IEC 25010 evaluation | Open data · ISO 25010 |
+| [VigiSalud ISO 5055](https://github.com/OwerLopez/vigisalud-iso5055) | ISO/IEC 20246 review and ISO/IEC 5055 code-quality indicators | ISO 5055 |
+| [EDA E2E Playwright](https://github.com/OwerLopez/tp6-automatizacion-eda-playwright) | E2E test automation of the CDC Peru EDA dashboard | Playwright · ISO 29119 |
+| [Testing Metrics](https://github.com/OwerLopez/software-testing-metrics) | Software testing metrics calculator | Python |
+
+</details>
+
+<details>
+<summary><b>🌐 Web & Product</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Portfolio](https://github.com/OwerLopez/ower-lopez-portfolio) | Bilingual engineering portfolio with SEO and E2E tests | Next.js 15 · React 19 · Playwright |
+| [Repost Pro](https://github.com/OwerLopez/tiktok-repost-pro) | Browser-extension product: [core](https://github.com/OwerLopez/tiktok-repost-pro), [extension](https://github.com/OwerLopez/repost-pro-extension), [landing](https://github.com/OwerLopez/repost-pro-landing) | TypeScript |
+| [DUHVIA](https://github.com/OwerLopez/duhvia-site) | Digital agency website | React · TypeScript · Tailwind v4 |
+| [Solidaria Perú](https://github.com/OwerLopez/solidaria_peru_page) | Institutional website for a social organisation | HTML · CSS · JS |
+| [Blog Aspectos](https://github.com/OwerLopez/react-tailwind-blog) | Academic blog SPA | React · Tailwind |
+
+</details>
+
+<details>
+<summary><b>🎓 Research, Project Management & Coursework</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [SIRCA RAG Review](https://github.com/OwerLopez/revision-sistematica-sirca-rag) | Systematic literature review on Retrieval-Augmented Generation | LaTeX |
+| [Cloud Vector DBs](https://github.com/OwerLopez/Cloud_BDV) | Pinecone vs Weaviate vs MongoDB Atlas benchmark | Vector databases |
+| [SIGI Retail](https://github.com/OwerLopez/gsti-lab03-sigi-inventarios) | Inventory system · Scrum vs Waterfall | JavaScript |
+| [Lab Reservations](https://github.com/OwerLopez/reserva-laboratorios-epis) | Lab booking system, integration management with OpenProject | JavaScript |
+| [Voice Assistant](https://github.com/OwerLopez/python-virtual-assistant) | Voice-controlled programming tutor with quiz and games | Python · Tkinter |
+
+</details>
+
+<details>
+<summary><b>🎮 Game Development</b></summary>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Advanced Locomotion](https://github.com/OwerLopez/Advanced-Locomotion-Unity3D) | State-driven character locomotion system | Unity · C# |
+| [DungeonCrawler2D](https://github.com/OwerLopez/DungeonCrawler2D) | 2D dungeon crawler prototype | Unity · C# |
+| [JuegoTanques3D](https://github.com/OwerLopez/JuegoTanques3D) | 3D tank combat with FSM enemy AI and live physics panel | Unity · C# |
+
+</details>
 
 ---
 
@@ -193,9 +275,6 @@
 <!-- Contacto -->
 <h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
 <div align="center">
-<a href="https://owerlopez.dev" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-owerlopez.dev-2b5cff?style=for-the-badge&logo=vercel&logoColor=white" style="margin-bottom: 5px;" />
-</a>
 <a href="https://www.credly.com/users/ower-frank-lopez-arela" target="_blank">
 <img src="https://img.shields.io/badge/Credly-51%20verified%20badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" style="margin-bottom: 5px;" />
 </a>
